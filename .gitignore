@@ -44,3 +44,19 @@ node_modules/
 .vercel/
 .env*
 !.env.example
+
+# Local Git backup
+.git-backup/
+
+# Next.js
+.next/
+out/
+build/
+
+# Dependencies
+node_modules/
+
+# Environment secrets
+.env
+.env.*
+!.env.example
