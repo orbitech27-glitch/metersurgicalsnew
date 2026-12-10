@@ -1,0 +1,65 @@
+
+# Please enter the commit message for your changes. Lines starting
+# with '#' will be ignored, and an empty message aborts the commit.
+#
+# On branch main
+# Changes to be committed:
+#	deleted:    448e631b-cb03-4847-ac26-30101ed1c028.jpg
+#	deleted:    BG.png
+#	deleted:    Logo c.png
+#	deleted:    Meter Surgicals Drapes.pdf
+#	deleted:    PDF1.png
+#	deleted:    PDF2.png
+#	deleted:    PDF3.png
+#	deleted:    Pics/8 Questions to Ask Your Doctor Before an Invasive Medical Procedure.jpg
+#	deleted:    Pics/Cinematic Operating Room Team.png
+#	deleted:    Pics/Logo-Sticker.pdf
+#	deleted:    Pics/New folder/General Surgery Drapes.jpg
+#	deleted:    Pics/New folder/Gynecology Surgery Drapes.jpg
+#	deleted:    Pics/New folder/Orthopedic Surgery Drapes.jpg
+#	deleted:    Pics/New folder/Other Medical & Surgical Disposables.jpg
+#	deleted:    Pics/New folder/Sterilization Wrapping Sheets.jpg
+#	deleted:    Pics/New folder/other surgical drapes
+#	deleted:    Pics/New folder/other surgical drapes.jpg
+#	modified:   README.md
+#	deleted:    "The \360\235\227\232\360\235\227\262\360\235\227\273\360\235\227\262\360\235\227\277\360\235\227\256\360\235\227\271 \360\235\227\246\360\235\230\202\360\235\227\277\360\235\227\264\360\235\227\262\360\235\227\277\360\235\230\206 \360\235\227\246\360\235\227\262\360\235\230\201 \360\235\237\255\360\235\237\261\360\235\237\264 \360\235\227\275\360\235\227\266\360\235\227\262\360\235\227\260\360\235\227\262 _ Empowering Precision in Surgery__In the heart of every succ .jpeg"
+#	deleted:    althea-clone
+#	deleted:    bd500319-cfe5-49a7-a1bd-6098e6315a1d.jpg
+#	deleted:    download (1).jpg
+#	deleted:    download.jpg
+#	deleted:    logo full.png
+#	deleted:    logo.png
+#	modified:   package-lock.json
+#	modified:   package.json
+#	deleted:    public/BG.png
+#	deleted:    public/cropped_test.jpg
+#	deleted:    public/download-hq.jpg
+#	deleted:    public/download.jpg
+#	deleted:    public/download.png
+#	deleted:    public/file.svg
+#	deleted:    public/globe.svg
+#	deleted:    public/meter/general-surgery-drapes.jpg
+#	deleted:    public/meter/isolation-gown.jpg
+#	deleted:    public/meter/laparoscopic-surgery.jpg
+#	deleted:    public/meter/operating-theatre-team.jpg
+#	deleted:    public/meter/shoe-covers.jpg
+#	deleted:    public/meter/surgeon-gown-blue.png
+#	deleted:    public/meter/surgeon-gown-front.png
+#	deleted:    public/next.svg
+#	deleted:    public/page-end.png
+#	deleted:    public/vercel.svg
+#	deleted:    public/window.svg
+#	deleted:    scratch_live.html
+#	deleted:    screencapture-surgeine-contact-2026-11-23-23_35_12.png
+#	modified:   src/app/products/msgs01/page.tsx
+#	modified:   src/app/products/ortho-pack-a1/page.tsx
+#	deleted:    src/components/ClinicPages.tsx
+#	deleted:    src/components/HomeCrossPortal.tsx
+#	deleted:    src/components/MedicalCross3D.tsx
+#	deleted:    src/components/MeterSite.tsx
+#	deleted:    src/components/ScrollQuoteReveal.tsx
+#	deleted:    src/components/ServicesWheel.tsx
+#	deleted:    src/components/SurgicalTool3D.tsx
+#	deleted:    src/lib/medicalCross.ts
+#	deleted:    src/lib/scrollQuote.ts
+#
