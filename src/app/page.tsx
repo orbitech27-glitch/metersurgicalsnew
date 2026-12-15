@@ -196,6 +196,74 @@ function adaptContent(source: string) {
   });
   return html;
 }
+function MeterSEOContent() {
+  return (
+    <section className="meter-seo-content">
+      <div className="meter-seo-inner">
+        <h2>About Meter Surgicals</h2>
+
+        <p>
+          Meter Surgicals is a surgical disposables manufacturer
+          incorporated in 2010, serving healthcare providers in India
+          and internationally. We offer surgical drapes, procedure
+          packs, sterilization wrapping sheets and non-woven medical
+          disposables for healthcare and operating theatre requirements.
+        </p>
+
+        <h2>Our Surgical Products</h2>
+
+        {brochureCategories.map((category) => (
+          <article key={category.title}>
+            <h3>{category.title}</h3>
+            <p>{category.summary}</p>
+
+            <ul>
+              {category.products.map((product) => (
+                <li key={product}>{product}</li>
+              ))}
+            </ul>
+          </article>
+        ))}
+
+        <h2>Frequently Asked Questions</h2>
+
+        {brochureQuestions.map(([question, answer]) => (
+          <details key={question}>
+            <summary>{question}</summary>
+            <p>{answer}</p>
+          </details>
+        ))}
+
+        <h2>Contact Meter Surgicals</h2>
+
+        <p>
+          Contact Meter Surgicals for surgical drapes, procedure packs
+          and medical disposable product enquiries.
+        </p>
+
+        <p>
+          Phone: <a href="tel:+918925499953">+91 89254 99953</a>
+        </p>
+
+        <p>
+          Phone: <a href="tel:+919344991323">+91 93449 91323</a>
+        </p>
+
+        <p>
+          Email:{" "}
+          <a href="mailto:metersurgicals@gmail.com">
+            metersurgicals@gmail.com
+          </a>
+        </p>
+
+        <p>
+          Plot No 43, Puzhuthivakkam Main Road,
+          Puzhuthivakkam, Chennai, Tamil Nadu – 600091, India.
+        </p>
+      </div>
+    </section>
+  );
+}
 export default function Home() {
   const [mobileMenuOpen, setMobileMenuOpen] = useState(false);
   const [html] = useState(() => adaptContent(framerHtml));
