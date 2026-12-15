@@ -735,8 +735,12 @@ export default function Home() {
     };
   }, []);
 
-  return <>
+  return (
+  <>
     <div dangerouslySetInnerHTML={{ __html: html }} />
+
+    <MeterSEOContent />
+
     <div className="mobile-section-menu">
       <button
         className="mobile-section-menu__toggle"
