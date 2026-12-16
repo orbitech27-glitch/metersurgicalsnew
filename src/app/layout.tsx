@@ -1,57 +1,25 @@
 
 import type { Metadata } from "next";
-import "./globals.css";
-
-const siteUrl = "https://metersurgicals.in";
 
 export const metadata: Metadata = {
-  metadataBase: new URL(siteUrl),
-
+  metadataBase: new URL("https://metersurgicals.in/"),
   title: {
-    default: "Meter Surgicals | Official Website – Surgical Drapes",
+    default: "Surgical Drapes Manufacturer in Chennai | Meter Surgicals",
     template: "%s | Meter Surgicals",
   },
-
   description:
-    "Meter Surgicals is a surgical disposables manufacturer incorporated in 2010. Explore surgical drapes, procedure packs, surgical gowns, bed sheets, sterilization wrapping sheets and non-woven medical disposables. Contact us for enquiries.",
-
-  applicationName: "Meter Surgicals",
-
-  keywords: [
-    "Meter Surgicals",
-    "Meter Surgicals Chennai",
-    "Meter Surgicals official website",
-    "surgical drapes manufacturer",
-    "surgical procedure packs",
-    "surgical gowns",
-    "sterilization wrapping sheets",
-    "medical disposables manufacturer",
-    "non-woven surgical products",
-    "surgical disposables Chennai",
-  ],
-
-  alternates: {
-    canonical: "/",
-  },
-
+    "Meter Surgicals, Chennai: manufacturer of surgical drapes, procedure packs and SMS sterilization wrapping sheets for hospitals in India and abroad.",
+  alternates: { canonical: "/" },
   openGraph: {
     type: "website",
-    url: siteUrl,
     siteName: "Meter Surgicals",
-    title: "Meter Surgicals | Official Website – Surgical Drapes",
+    title: "Surgical Drapes Manufacturer in Chennai | Meter Surgicals",
     description:
-      "Explore surgical drapes, procedure packs, gowns and non-woven medical disposables from Meter Surgicals.",
-    locale: "en_IN",
+      "Surgical drapes, procedure packs, wrapping sheets and non-woven disposables for hospitals and operating theatres.",
+    url: "/",
+    images: ["/meter/meter-surgicals-logo.png"],
   },
-
-  robots: {
-    index: true,
-    follow: true,
-    googleBot: {
-      index: true,
-      follow: true,
-    },
-  },
+  robots: { index: true, follow: true },
 };
 
 const structuredData = {
