@@ -1,8 +1,9 @@
-
 import type { Metadata } from "next";
 
+const siteUrl = "https://metersurgicals.in";
+
 export const metadata: Metadata = {
-  metadataBase: new URL("https://metersurgicals.in/"),
+  metadataBase: new URL(siteUrl),
   title: {
     default: "Surgical Drapes Manufacturer in Chennai | Meter Surgicals",
     template: "%s | Meter Surgicals",
@@ -30,6 +31,7 @@ const structuredData = {
       "@id": `${siteUrl}/#organization`,
       name: "Meter Surgicals",
       url: siteUrl,
+      logo: `${siteUrl}/meter/meter-surgicals-logo.png`,
       email: "metersurgicals@gmail.com",
       telephone: ["+91 89254 99953", "+91 93449 91323"],
       foundingDate: "2010",
@@ -47,9 +49,7 @@ const structuredData = {
       "@id": `${siteUrl}/#website`,
       name: "Meter Surgicals",
       url: siteUrl,
-      publisher: {
-        "@id": `${siteUrl}/#organization`,
-      },
+      publisher: { "@id": `${siteUrl}/#organization` },
       inLanguage: "en-IN",
     },
   ],
@@ -61,18 +61,10 @@ export default function RootLayout({
   children: React.ReactNode;
 }>) {
   return (
-    <html lang="en">
+    <html lang="en-IN">
       <head>
-        <link
-          rel="preconnect"
-          href="https://fonts.gstatic.com"
-          crossOrigin="anonymous"
-        />
-        <link
-          rel="preconnect"
-          href="https://framerusercontent.com"
-          crossOrigin="anonymous"
-        />
+        <link rel="preconnect" href="https://fonts.gstatic.com" crossOrigin="anonymous" />
+        <link rel="preconnect" href="https://framerusercontent.com" crossOrigin="anonymous" />
         <link
           rel="modulepreload"
           fetchPriority="low"
@@ -85,7 +77,6 @@ export default function RootLayout({
           }}
         />
       </head>
-
       <body>{children}</body>
     </html>
   );
