@@ -8,11 +8,19 @@
     "start": "next start",
     "lint": "eslint"
   },
+<<<<<<< HEAD
  "dependencies": {
   "@next/third-parties": "latest",
   "next": "16.4.6",
   "react": "19.3.0",
   "react-dom": "19.3.0"
+=======
+  "dependencies": {
+    "@next/third-parties": "^16.5.3",
+    "next": "16.4.6",
+    "react": "19.3.0",
+    "react-dom": "19.3.0"
+>>>>>>> 0f4dcbf (Updated Meter Surgicals website)
   },
   "devDependencies": {
     "@types/node": "^20",

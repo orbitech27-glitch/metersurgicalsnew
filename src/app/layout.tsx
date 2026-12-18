@@ -1,5 +1,6 @@
 import type { Metadata } from "next";
-import { GoogleTagManager } from "@next/third-parties/google";
+import Script from "next/script";
+
 const siteUrl = "https://metersurgicals.in";
 
 export const metadata: Metadata = {
@@ -77,22 +78,20 @@ export default function RootLayout({
           }}
         />
       </head>
-      <body>{children}</body>
-      export default function RootLayout({
-  children,
-}: Readonly<{
-  children: React.ReactNode;
-}>) {
-  return (
-    <html lang="en-IN">
-      <GoogleTagManager gtmId="GTM-WJSDML6Q" />
-      <head>
-        {/* your existing preconnect, modulepreload and schema script stay here */}
-      </head>
-      <body>{children}</body>
-    </html>
-  );
-}
+      <body>
+        <Script
+          src="https://www.googletagmanager.com/gtm.js?id=GTM-WJSDML6Q"
+          strategy="afterInteractive"
+        />
+        <Script id="google-tag-init" strategy="afterInteractive">
+          {`
+            window.dataLayer = window.dataLayer || [];
+            function gtag(){dataLayer.push(arguments);}
+            gtag('js', new Date());
+          `}
+        </Script>
+        {children}
+      </body>
     </html>
   );
 }
