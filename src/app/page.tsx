@@ -211,7 +211,7 @@ function MeterSEOContent() {
         </p>
 
         <h2>Our Surgical Products</h2>
-
+<div className="meter-seo-grid">
         {brochureCategories.map((category) => (
           <article key={category.title}>
             <h3>{category.title}</h3>
@@ -224,19 +224,19 @@ function MeterSEOContent() {
             </ul>
           </article>
         ))}
-
+</div>
         <h2>Frequently Asked Questions</h2>
-
+<div className="meter-seo-faq">
         {brochureQuestions.map(([question, answer]) => (
           <details key={question}>
             <summary>{question}</summary>
             <p>{answer}</p>
           </details>
         ))}
-
+</div>
         <h2>Contact Meter Surgicals</h2>
 
-        <p>
+        <p className="meter-seo-center">
           Contact Meter Surgicals for surgical drapes, procedure packs
           and medical disposable product enquiries.
         </p>
