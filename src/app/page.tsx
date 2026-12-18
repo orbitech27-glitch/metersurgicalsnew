@@ -769,6 +769,7 @@ export default function Home() {
           </a>
         ))}
       </nav>
-    </div>
-  </>;
+     </div>
+  </>
+  );
 }
