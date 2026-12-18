@@ -6,13 +6,24 @@ const siteUrl = "https://metersurgicals.in";
 
 export const metadata: Metadata = {
   metadataBase: new URL(siteUrl),
+
   title: {
     default: "Surgical Drapes Manufacturer in Chennai | Meter Surgicals",
     template: "%s | Meter Surgicals",
   },
+
   description:
     "Meter Surgicals, Chennai: manufacturer of surgical drapes, procedure packs and SMS sterilization wrapping sheets for hospitals in India and abroad.",
+
+  icons: {
+    icon: "/meter/meter-surgicals-logo.png",
+    shortcut: "/meter/meter-surgicals-logo.png",
+    apple: "/meter/meter-surgicals-logo.png",
+  },
+
   alternates: { canonical: "/" },
+
+  // Keep your existing Open Graph and robots settings
   openGraph: {
     type: "website",
     siteName: "Meter Surgicals",

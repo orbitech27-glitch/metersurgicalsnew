@@ -11275,6 +11275,80 @@ body {
   color: #fff;
   font: 500 12px/1 "Inter Display", Arial, sans-serif;
 }
+
+/* ===== Footer alignment fix ===== */
+
+/* Footer becomes a wrapping flex container with even columns */
+footer {
+  display: flex !important;
+  flex-flow: row wrap !important;
+  align-items: flex-start !important;
+  justify-content: space-between !important;
+  gap: 32px 48px !important;
+  box-sizing: border-box;
+  width: min(100%, 1072px) !important;
+  margin-inline: auto !important;
+  padding-inline: 20px;
+}
+
+/* Left text column */
+footer .framer-1jykted {
+  flex: 1 1 360px !important;
+  min-width: 0;
+}
+
+/* Stats column: equal columns, top-aligned (overrides the 46% rule) */
+.framer-F45SA .meter-factual-stats {
+  flex: 1 1 360px !important;
+  width: auto !important;
+  max-width: 520px;
+  margin: 0 !important;
+  align-items: start;
+}
+.framer-F45SA .meter-factual-stats > div { text-align: left; }
+
+/* Brand row: full width, centered, below the columns */
+footer .meter-home-footer-brand {
+  flex: 0 0 100% !important;
+  order: 99;
+  justify-content: center !important;
+  margin: 8px 0 0 !important;
+  padding-top: 24px;
+  border-top: 1px solid rgba(24, 48, 68, .12);
+}
+
+/* Brand text colors on the light footer */
+footer .meter-home-footer-brand .meter-home-brand-copy b { color: #183044; }
+footer .meter-home-footer-brand .meter-home-brand-copy small { color: #397b94; }
+
+/* Contact block (the replaced newsletter form) */
+.meter-footer-contact-info {
+  width: 100%;
+  max-width: 640px;
+  margin-inline: auto;
+  justify-items: center;
+  text-align: center;
+}
+
+/* Tablet and mobile: stack everything and center */
+@media (max-width: 809.98px) {
+  footer {
+    flex-direction: column !important;
+    align-items: center !important;
+    text-align: center;
+    gap: 28px !important;
+  }
+  footer .framer-1jykted,
+  .framer-F45SA .meter-factual-stats {
+    flex: 0 0 auto !important;
+    width: 100% !important;
+    max-width: 100%;
+    align-items: center !important;
+  }
+  .framer-F45SA .meter-factual-stats { grid-template-columns: 1fr; }
+  .framer-F45SA .meter-factual-stats > div { text-align: center; }
+}
+
 #ready-to-begin a.framer-cw4pz3,
 #ready-to-begin a.framer-cw4pz3 * {
   color: #fff !important;

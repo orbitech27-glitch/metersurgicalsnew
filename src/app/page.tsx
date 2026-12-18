@@ -513,7 +513,7 @@ export default function Home() {
       if (paragraph.textContent?.includes("About Meter Surgicals")) {
         paragraph.textContent = "ABOUT METER SURGICALS";
       } else {
-        paragraph.textContent = "Incorporated in 2010, Meter Surgicals is a CE-certified manufacturer serving healthcare providers in India and internationally. Its vision is to enhance quality, hygiene, and infection control in surgical environments with disposable surgical-care products.";
+        
       }
     });
     approach?.querySelectorAll<HTMLElement>('[data-framer-name="Headline"] h2').forEach((heading) => { heading.textContent = "Quality, hygiene and infection control."; });
@@ -739,7 +739,7 @@ export default function Home() {
   <>
     <div dangerouslySetInnerHTML={{ __html: html }} />
 
-    <MeterSEOContent />
+    {/* <MeterSEOContent /> */}
 
     <div className="mobile-section-menu">
       <button
