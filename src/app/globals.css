@@ -864,7 +864,28 @@
   font-weight: 600;
   unicode-range: U+0102-0103, U+0110-0111, U+0128-0129, U+0168-0169, U+01A0-01A1, U+01AF-01B0, U+1EA0-1EF9, U+20AB
 }
+.meter-home-brand img,
+.meter-home-footer-brand img { width: auto !important; height: 48px !important; max-width: 160px; object-fit: contain; }
+/* Header logo: responsive */
+.meter-home-brand img { width: 56px; height: 56px; }
 
+@media (max-width: 809.98px) {
+  .framer-UYKUh .framer-fd3k86.meter-home-brand-wrap {
+    transform: none !important;
+    top: 12px !important;
+    left: 14px !important;
+    max-width: calc(100vw - 132px) !important; /* leaves room for the Menu button */
+  }
+  .meter-home-brand { gap: 8px; }
+  .meter-home-brand img { width: 44px; height: 44px; }
+  .meter-home-brand-copy b { font-size: 15px; letter-spacing: .02em; }
+  .meter-home-brand-copy small { font-size: 9px; }
+}
+
+@media (max-width: 380px) {
+  .meter-home-brand img { width: 38px; height: 38px; }
+  .meter-home-brand-copy b { font-size: 13px; }
+}
 @font-face {
   font-family: "Dancing Script";
   src: url("https://framerusercontent.com/third-party-assets/fontshare/wf/BN45BIJG3OSM3U5DQKGTXHJHBQVFPAZF/2Y2ZQSKBLUCBNEF3SD4L3PYHHWSKTGVF/Q7YMGCCX6E4CPFH3XWQ7VIDPFTCQZANM.woff2");
@@ -11745,3 +11766,23 @@ footer .meter-home-footer-brand .meter-home-brand-copy small { color: #397b94; }
     text-align: center !important;
   }
 }
+@media (max-width: 809.98px) {
+  .framer-UYKUh .framer-10323t4::before {
+    content: "";
+    position: absolute;
+    top: 0; left: 0; right: 0;
+    height: 84px;
+    background: linear-gradient(to bottom, rgba(8, 28, 44, .65), rgba(8, 28, 44, 0));
+    pointer-events: none;
+    transition: background .25s ease;
+  }
+
+  .framer-UYKUh .framer-10323t4:has(.meter-home-brand--scrolled)::before {
+    height: 72px;
+    background: rgba(255, 255, 255, .94);
+    -webkit-backdrop-filter: blur(10px);
+    backdrop-filter: blur(10px);
+    box-shadow: 0 1px 12px rgba(7, 26, 40, .12);
+  }
+}
+
