@@ -4,6 +4,7 @@ import { useEffect, useState } from "react";
 import { framerHtml } from "./content";
 import { initQuoteReveal } from "@/lib/quoteReveal";
 import { initServicesWheel } from "@/lib/servicesWheel";
+import { initMobileServicesWheel } from "@/lib/mobileServicesWheel";
 import { initScrollFadeIn } from "@/lib/scrollFadeIn";
 
 const brochureCategories = [
@@ -480,6 +481,11 @@ export default function Home() {
       rangeCta.className = "meter-product-range-cta";
       rangeCta.innerHTML = '<a href="#journal-preview">View Full Product Range</a>';
       services.insertAdjacentElement("afterend", rangeCta);
+    }
+    if (services && window.matchMedia("(max-width: 1199.98px)").matches) {
+      cleanups.push(
+        initMobileServicesWheel(services, carouselOrder.map((i) => brochureCategories[i])),
+      );
     }
 
     const journey = document.getElementById("why-althea");

@@ -22,7 +22,9 @@ export function initQuoteReveal(quoteContainer: HTMLElement): () => void {
   runway.style.maxWidth = "100%";
   runway.style.overflow = "visible";
   // 2600px runway for smooth, responsive, readable scrolling
-  runway.style.height = "calc(100vh + 2600px)";
+  // Shorter runway on phones so the reveal doesn't feel endless
+  runway.style.height = window.matchMedia("(max-width: 809.98px)").matches ? "calc(100svh + 1600px)"
+   : "calc(100vh + 2600px)";
 
   const sticky = document.createElement("div");
   sticky.id = "quote-sticky-viewport";
